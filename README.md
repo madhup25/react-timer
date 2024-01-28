@@ -1,4 +1,4 @@
-# Todo App
+# Timer App
 
 Created with React and Vite.
 
